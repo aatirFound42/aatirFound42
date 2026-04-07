@@ -8,6 +8,10 @@
 
 *“Deep learning is just applied calculus, but please don't tell the prompt engineers.”*
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aatirFound42&label=Core%20Dumps%20(Views)&color=ff4d4d&style=flat" alt="Profile Views" />
+</p>
+
 </div>
 
 ---
@@ -21,6 +25,26 @@ While normal developers are out building aesthetically pleasing web apps, mainta
 ---
 
 ## 🛠️ The Tech Stack (Ranked by Pain Level)
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" title="C++" />
+  <img width="15" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" height="40" alt="C" title="C" />
+  <img width="15" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="40" alt="Python" title="Python" />
+  <img width="15" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" height="40" alt="Java" title="Java" />
+  <img width="15" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker" />
+  <img width="15" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" height="40" alt="Kubernetes" title="Kubernetes" />
+  <img width="15" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" height="40" alt="Terraform" title="Terraform" />
+  <img width="15" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" height="40" alt="Prometheus" title="Prometheus" />
+</div>
+
+<br>
 
 ### 💀 The "I Like To Suffer" Tier (Primary Love Languages)
 
@@ -66,7 +90,7 @@ I am terrified of you. Please keep your CSS, your 40,000 node_modules, and your 
 
 ---
 
-## 📊 Unverifiable System Telemetry
+## 📈 Unverifiable System Telemetry (And some actual stats)
 
 | Metric | Current Status |
 | :--- | :--- |
@@ -75,6 +99,16 @@ I am terrified of you. Please keep your CSS, your 40,000 node_modules, and your 
 | 💥 **Segfaults Survived** | `Countless` |
 | ☕ **Blood-Caffeine Level** | `Critical` |
 | 🔋 **Sanity Remaining** | `[██░░░░░░░░] 20%` |
+
+<br>
+
+<p align="center">
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aatirFound42&theme=dark&hide_border=true" alt="aatirFound42 streak" />
+</p>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aatirFound42&radius=16&theme=react&area=true&order=5&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&hide_border=true" height="300" alt="activity graph"/>
+</div>
 
 ---
 
