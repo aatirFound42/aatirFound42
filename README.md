@@ -1,8 +1,20 @@
 <div align="center">
 
-# **Aatir Jawed**
+<table border="0" cellspacing="0" cellpadding="15" align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://media4.giphy.com/media/v1.Y2lkPTZjMDliOTUyYXFzejI2NDByOGRpdmdzNmlnMmUwZHQ4YjFtMmR0eG5idGNkOTY1eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JIX9t2j0ZTN9S/200.gif" width="180" height="180" alt="Cracked Intensity" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="180" height="180" alt="Aatir's Brain" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Nelder-Mead_Simionescu.gif/250px-Nelder-Mead_Simionescu.gif" width="180" height="180" alt="Mathematical Optimization Grid" />
+    </td>
+  </tr>
+</table>
 
-<img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="150" height="150" style="border-radius: 50%;" />
+# **Aatir Jawed**
 
 ### *AI/ML Developer | Low-Level Systems | Math Masochist*
 
@@ -99,6 +111,8 @@ I am terrified of you. Please keep your CSS, your 40,000 node_modules, and your 
 | 💥 **Segfaults Survived** | `Countless` |
 | ☕ **Blood-Caffeine Level** | `Critical` |
 | 🔋 **Sanity Remaining** | `[██░░░░░░░░] 20%` |
+| 🩸 **C++ Stockholm Syndrome** | `[█████████░] 99% - I CAN FIX IT` |
+| 📉 **Gradient Descent** | `[████████░░] 80% - STUCK IN LOCAL MINIMA` |
 
 <br>
 
